@@ -1,0 +1,6 @@
+node_modules
+.next
+.git
+evaluation/report.md
+*.log
+.DS_Store
